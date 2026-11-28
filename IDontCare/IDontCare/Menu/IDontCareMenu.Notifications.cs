@@ -15,14 +15,14 @@ namespace IDontCare.Menu
         [SettingPropertyGroup(NotificationGroupName, GroupOrder = NotificationsGroupOrder)]
         public Dropdown<string> OnHeroGainedSkillFilterMode { get; set; } = new Dropdown<string>(FilteringDefaultDropdownValues, 0);
 
-        [SettingPropertyBool("{=IDC.036}Filter new part unlocked", HintText = "{=IDC.036Hint}Text like 'New Smiting Part Unlocked: [Part] for [Weapon]'", RequireRestart = false, Order = 5)]
+        [SettingPropertyBool("{=IDC.036}Filter new part unlocked", HintText = "{=IDC.036Hint}Text like 'New Smiting Part Unlocked: [Part] for [Weapon]'", RequireRestart = false, Order = 3)]
         [SettingPropertyGroup(NotificationGroupName, GroupOrder = NotificationsGroupOrder)]
         public bool FilterNewPartUnlocked
         {
             get => _filterNewPartUnlocked;
             set
             {
-                AdvancedFiltering.HandleGenericStringSearchingFlag(value, "{=o0qwDa0q}");
+                AdvancedFiltering.HandleGenericStringSearchingFlag(value, "{=p9F90bc0}");
                 _filterNewPartUnlocked = value;
             }
         }
@@ -30,14 +30,14 @@ namespace IDontCare.Menu
 
         [SettingPropertyBool("{=IDC.037}Filter notables relations", 
                              HintText = "{=IDC.037Hint}Text like 'Your relation increased by [relation] with nearby notables'", 
-                             RequireRestart = false, Order = 6)]
+                             RequireRestart = false, Order = 4)]
         [SettingPropertyGroup(NotificationGroupName, GroupOrder = NotificationsGroupOrder)]
         public bool FilterNotableRelationIncreased
         {
             get => _filterRelationIncreased;
             set
             {
-                AdvancedFiltering.HandleGenericStringSearchingFlag(value, "{=p9F90bc0}");
+                AdvancedFiltering.HandleGenericStringSearchingFlag(value, "{=o0qwDa0q}");
                 _filterRelationIncreased = value;
             }
         }
@@ -47,19 +47,19 @@ namespace IDontCare.Menu
                                 HintText = "{=IDC.038Hint}Relation changed notifications positive value. "
                                            + "If new relation is in positive (0, 100) and lower or equal this value, show notification. "
                                            + "Set to -1 to disable all positive relation notifications",
-                                RequireRestart = false, Order = 3)]
+                                RequireRestart = false, Order = 5)]
         [SettingPropertyGroup(NotificationGroupName, GroupOrder = NotificationsGroupOrder)]
         public int OnHeroRelationChangedFilterPositiveRelation { get; set; } = 100;
 
         [SettingPropertyInteger("{=IDC.039}On Relation Change Negative", -100, 0,
                                 HintText = "{=IDC.039Hint}Relation changed notifications negative value. "
                                             + "If new relation is in negative (-100, -1) and higher or equal this value, show notification. "
-                                            + "Set to 0 to disable all positive negative notifications'",
-                                RequireRestart = false, Order = 4)]
+                                            + "Set to 0 to disable all negative relation notifications'",
+                                RequireRestart = false, Order = 6)]
         [SettingPropertyGroup(NotificationGroupName, GroupOrder = NotificationsGroupOrder)]
         public int OnHeroRelationChangedFilterNegativeRelation { get; set; } = -100;
 
-        [SettingPropertyBool("{=IDC.040}Filter high security relation change", HintText = "{=IDC.040Hint}Notification when relation increases due to high security", RequireRestart = false, Order = 6)]
+        [SettingPropertyBool("{=IDC.040}Filter high security relation change", HintText = "{=IDC.040Hint}Notification when relation increases due to high security", RequireRestart = false, Order = 7)]
         [SettingPropertyGroup(NotificationGroupName, GroupOrder = NotificationsGroupOrder)]
         public bool FilterHighSecurityRelationChanged
         {
@@ -72,7 +72,7 @@ namespace IDontCare.Menu
         }
         private bool _filterHighSecurityRelationChanged = false;
 
-        [SettingPropertyBool("{=IDC.041}Filter high loyalty relation change", HintText = "{=IDC.041Hint}Notification when relation increases due to high loyalty", RequireRestart = false, Order = 6)]
+        [SettingPropertyBool("{=IDC.041}Filter high loyalty relation change", HintText = "{=IDC.041Hint}Notification when relation increases due to high loyalty", RequireRestart = false, Order = 8)]
         [SettingPropertyGroup(NotificationGroupName, GroupOrder = NotificationsGroupOrder)]
         public bool FilterHighLoyaltyRelationChanged
         {
@@ -86,7 +86,7 @@ namespace IDontCare.Menu
         private bool _filterHighLoyaltyRelationChanged = false;
 
 
-        [SettingPropertyBool("{=IDC.042}Siege weapons hits", HintText = "{=IDC.042Hint}Notification when siege weapons of settlement/besieger hit the other's party weapons", RequireRestart = false, Order = 7)]
+        [SettingPropertyBool("{=IDC.042}Siege weapons hits", HintText = "{=IDC.042Hint}Notification when siege weapons of settlement/besieger hit the other's party weapons", RequireRestart = false, Order = 9)]
         [SettingPropertyGroup(NotificationGroupName, GroupOrder = NotificationsGroupOrder)]
         public bool FilterSiegeWeaponsHits
         {

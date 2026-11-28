@@ -1,8 +1,6 @@
-﻿using IDontCare.Filtering;
-using MCM.Abstractions.Attributes;
+﻿using MCM.Abstractions.Attributes;
 using MCM.Abstractions.Attributes.v2;
 using MCM.Common;
-using System;
 
 namespace IDontCare.Menu
 {
@@ -14,7 +12,7 @@ namespace IDontCare.Menu
 
         [SettingPropertyBool("{=IDC.028}Enable global override setting", HintText = "{=IDC.028Hint}Enable [ticked] or Disable [unticked]", RequireRestart = false, Order = 1)]
         [SettingPropertyGroup(GlobalGroupName, GroupOrder = GlobalGroupOrder)]
-        public bool AreGlobalSettingsEnabled { get; set; } = true;
+        public bool AreGlobalSettingsEnabled { get; set; } = false;
 
         [SettingPropertyBool("{=IDC.029}Global filter mode", HintText = "{=IDC.029Hint}All the settings will use this if global override is active", RequireRestart = false, Order = 2)]
         [SettingPropertyGroup(GlobalGroupName, GroupOrder = GlobalGroupOrder)]
