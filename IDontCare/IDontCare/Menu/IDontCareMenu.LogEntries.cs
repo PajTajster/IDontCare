@@ -26,7 +26,7 @@ namespace IDontCare.Menu
         [SettingPropertyGroup(LogEntriesGroupName, GroupOrder = LogEntriesGroupOrder)]
         public Dropdown<string> CharacterInsultedFilterMode { get; set; } = new Dropdown<string>(FilteringDefaultDropdownValues, 0);
 
-        [SettingPropertyDropdown("{=IDC.007}Death Entries", HintText = "{=IDC.007Hint}Texts like '[some guy] died of old age.' or '[some lord] was executed by [some other lord]'", RequireRestart = false)]
+        [SettingPropertyDropdown("{=IDC.007}Death Entries", HintText = "{=IDC.007Hint}Texts like '[some guy] died of old age.' or '[some lord] was executed by [some other lord]'", RequireRestart = false, Order = 7)]
         [SettingPropertyGroup(LogEntriesGroupName, GroupOrder = LogEntriesGroupOrder)]
         public Dropdown<string> CharacterKilledFilterMode { get; set; } = new Dropdown<string>(FilteringDefaultDropdownValues, 0);
 
